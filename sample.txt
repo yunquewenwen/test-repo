@@ -1,1 +1,1 @@
-Adding  a  new line 
+Here are some changes made to be merged.
